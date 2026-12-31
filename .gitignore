@@ -1,0 +1,4 @@
+/figures/
+/figure_revision_manifest.json
+__pycache__/
+.venv/

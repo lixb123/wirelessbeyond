@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.csv -text
+*.py -text
+requirements.txt -text

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Cite this software release and the versioned tables listed in README.md when
+  using these materials.
+title: WirelessBeyond plotting code for deadline-aware Wi-Fi sensing
+type: software
+version: 1.0.0
+repository-code: https://github.com/lixb123/wirelessbeyond
+url: https://github.com/lixb123/wirelessbeyond/releases/tag/v1.0.0
+authors:
+- family-names: Li
+  given-names: Xiaobao
+- family-names: Zhu
+  given-names: Linxue
+- family-names: Liu
+  given-names: Jinlong
+- family-names: Liu
+  given-names: Xu
+- family-names: Wang
+  given-names: Hebin
+keywords:
+- Wi-Fi sensing
+- network scheduling
+- offline replay
